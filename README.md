@@ -490,7 +490,7 @@ listed below. Feel free to add additional links to the dataset.
 - [Deep Learning and Scientific Computing with R
   torch](https://skeydan.github.io/Deep-Learning-and-Scientific-Computing-with-R-torch/)
 - [Lessons Learned From Running R in
-  Production](https://matthewrkaye.com/posts/2023-06-29-lessons-learned-from-running-r-in-production/lessons-learned-from-running-r-in-production.html)
+  Production](https://sn-p.sh/blog/lessons-learned-from-running-r-in-production/)
 - [Tidy design principles](https://design.tidyverse.org/)
 - [Mixed Models with R](https://m-clark.github.io/mixed-models-with-R/)
 - [Yet Again: R + Data Science](https://yards.albert-rapp.de/)
