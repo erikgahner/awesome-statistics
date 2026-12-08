@@ -1,42 +1,43 @@
 # Awesome statistics [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 The repository consists of a dataset with curated links to material
-dealing with statistics and data. There is a total of 2015 active links
+dealing with statistics and data. There is a total of 2006 active links
 in the dataset. The 296 awesome/recommended links in the dataset are
 listed below. Feel free to add additional links to the dataset.
 
 # Most recent links added to the dataset
 
-- [The 4 Layers of Testing Every R Package
-  Needs](https://www.appsilon.com/post/4-layers-of-testing-every-r-package-needs)
-- [Binary logistic regression in
-  R](https://statsandr.com/blog/binary-logistic-regression-in-r/)
-- [The annotated PyTorch training
-  loop](https://idlemachines.co.uk/essays/pytorch-training-loop)
-- [The Data Analyst’s Guide to Cause and
-  Effect](https://theissbendixen.com/dag-book/)
-- [11 Test Smells That Make Your Tests Lie to
-  You](https://jakubsobolewski.com/blog/test-smells-in-r/)
-- [How to create a more accessible line
-  chart](https://nrennie.rbind.io/scrollytelling/posts/chart-styling/)
-- [tufte-viz Claude Code skill — Edward Tufte data visualization
-  principles](https://gist.github.com/aparente/e48c353755958621b3c0004593105a90)
-- [Friends don’t let friends run moderated cross-country
-  regressions](https://www.the100.ci/2026/05/20/friends-dont-let-friends-run-moderated-cross-country-regressions/)
-- [Five ggplot2 functions I wish I’d known about
-  earlier](https://nrennie.rbind.io/blog/five-ggplot2-functions/)
-- [Are you ready for R? A Workbook for R for Political Science and
-  Beyond](https://strauszm.github.io/AreYouReady/docs/)
-- [Statistical Computing using R and
-  Python](https://srvanderplas.github.io/stat-computing-r-python/)
-- [Models as Prediction Machines: How to Convert Confusing Coefficients
-  Into Clear Quantities](https://doi.org/10.1177/25152459261424825)
-- [Introducing ggauto: automating better
-  charts](https://nrennie.rbind.io/blog/introducing-ggauto/)
-- [Bayesian statistics for confused data
-  scientists](https://nchagnet.pages.dev/blog/bayesian-statistics-for-confused-data-scientists/)
-- [How to Estimate a Mean, and What It Means for
-  Science](https://haines-lab.com/post/how-to-estimate-a-mean-and-what-it-means-for-science/)
+- [Wikipedia pageviews in R: statistics articles lost more than half
+  their readers in four
+  years](https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/)
+- [Reproducible Data Processing and Visualization in R and
+  tidyverse](https://wrangling.tidyver.se/)
+- [Bayesian Hierarchical Models: Partial Pooling Explained (With a
+  Worked
+  Example)](https://casrai.org/guides/bayesian-hierarchical-models)
+- [How to build a custom R graphics
+  device](https://blog.djnavarro.net/posts/2026-10-18_canvas-graphics/)
+- [Build your own decision
+  model](https://nishtahir.com/build-your-own-decision-model/)
+- [Dual axes, not
+  dueling](https://dbtcharts.com/blog/dual-axes-not-dueling/)
+- [CRAN Task View: Package Development and
+  Maintenance](https://cran.r-project.org/web/views/PackageDevelopment.html)
+- [Weighting
+  Methods](https://ngreifer.github.io/WeightIt/articles/weighting-methods.html)
+- [Partial pooling as an answer to the reference class
+  problem](https://sudippaul.substack.com/p/partial-pooling-as-an-answer-to-the)
+- [An interactive guide to the data-ink
+  ratio](https://tuftesrazor.scienceux.org/)
+- [Cluster analysis: A skeptic’s
+  guide](https://janhove.github.io/posts/2026-09-18-latent-clusters/)
+- [Different distributions, same
+  boxplot](https://janhove.github.io/posts/2026-08-17-boxplot-distributions/)
+- [ROC, Paper, Scissor,
+  Shoe](https://www.kenkoonwong.com/blog/roc-auc-dca/)
+- [Deep Learning with Python](https://deeplearningwithpython.io/)
+- [data.table, base, dplyr, pandas, and
+  polars](https://arelbundock.com/posts/dt_tb_df/index.html)
 
 # General
 
@@ -183,8 +184,6 @@ listed below. Feel free to add additional links to the dataset.
 - [Logistic
   Regression](https://mlu-explain.github.io/logistic-regression/)
 - [Linear Regression](https://mlu-explain.github.io/linear-regression/)
-- [Logistic regression is not
-  fucked](http://jakewestfall.org/blog/index.php/2018/03/12/logistic-regression-is-not-fucked/)
 - [A User’s Guide to Statistical Inference and
   Regression](https://mattblackwell.github.io/gov2002-book/)
 
@@ -348,6 +347,8 @@ listed below. Feel free to add additional links to the dataset.
   Charts](https://flowingdata.com/projects/dishonest-charts/)
 - [Visualization for Social Data
   Science](https://vis4sds.github.io/vis4sds/)
+- [An interactive guide to the data-ink
+  ratio](https://tuftesrazor.scienceux.org/)
 
 # Data
 
@@ -490,7 +491,7 @@ listed below. Feel free to add additional links to the dataset.
 - [Deep Learning and Scientific Computing with R
   torch](https://skeydan.github.io/Deep-Learning-and-Scientific-Computing-with-R-torch/)
 - [Lessons Learned From Running R in
-  Production](https://matthewrkaye.com/posts/2023-06-29-lessons-learned-from-running-r-in-production/lessons-learned-from-running-r-in-production.html)
+  Production](https://sn-p.sh/blog/lessons-learned-from-running-r-in-production/)
 - [Tidy design principles](https://design.tidyverse.org/)
 - [Mixed Models with R](https://m-clark.github.io/mixed-models-with-R/)
 - [Yet Again: R + Data Science](https://yards.albert-rapp.de/)
@@ -557,6 +558,7 @@ listed below. Feel free to add additional links to the dataset.
 - [Computational Methods for Economists using
   Python](https://opensourceecon.github.io/CompMethods/)
 - [Python Developer Tooling Handbook](https://pydevtools.com/handbook/)
+- [Deep Learning with Python](https://deeplearningwithpython.io/)
 
 ## Julia
 
@@ -577,7 +579,6 @@ listed below. Feel free to add additional links to the dataset.
 
 ## Stata
 
-- [Stata Tutorial](https://data.princeton.edu/stata/)
 - [Tips for using
   Stata](https://www.techtips.surveydesign.com.au/blog/categories/stata)
 - [Dictionary: Stata to
@@ -662,4 +663,4 @@ listed below. Feel free to add additional links to the dataset.
   Thrones](http://allendowney.blogspot.com/2015/03/bayesian-survival-analysis-for-game-of.html)
 - [Clickbait-Corrected p-Value](https://xkcd.com/2001/)
 - [xkcd and Data
-  Science](https://davidlindelof.com/data-science-the-xkcd-edition/)
+  Science](https://blog.davidlindelof.com/posts/2023/02/data-science-the-xkcd-edition/index.html)
