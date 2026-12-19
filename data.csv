@@ -2051,3 +2051,4 @@ id,title,url,category,dead,awesome,revision
 2050,"Bayesian Hierarchical Models: Partial Pooling Explained (With a Worked Example)",https://casrai.org/guides/bayesian-hierarchical-models,Bayesian,0,0,"2026-10-21"
 2051,"Reproducible Data Processing and Visualization in R and tidyverse",https://wrangling.tidyver.se/,R,0,0,"2026-11-11"
 2052,"Wikipedia pageviews in R: statistics articles lost more than half their readers in four years",https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/,R,0,0,"2026-12-08"
+2053,"SlotAudit data: round-by-round results of online slots, counted in the studios' official demos",https://github.com/Matzedoon/slotaudit-data,dataset,0,0,"2026-12-19"
